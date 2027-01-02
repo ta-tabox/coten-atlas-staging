@@ -1,0 +1,5 @@
+:HL["/coten-atlas-staging/_next/static/chunks/35rswqjelm12s.css","style"]
+:HL["/coten-atlas-staging/_next/static/chunks/144r3r--glw-1.css","style"]
+2:[["children",{"s":"__PAGE__","h":160}]]
+1:[["children",{"s":"/_not-found","h":96,"c":"$Q2"}]]
+0:{"b":"2-1usnaRIB-VxEGKqgtGF","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
